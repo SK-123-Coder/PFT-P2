@@ -9,7 +9,7 @@ The application includes secure authentication using JSON Web Tokens (JWT), user
 ## Live Demo
 
 - **Frontend:** [Personal Finance Tracker](https://client-pft-p2.vercel.app)
-- **Backend API:** [Backend Server](YOUR_RENDER_URL)
+- **Backend API:** [Backend Server](https://pft-p2.onrender.com)
 
 ---
 ## Features
