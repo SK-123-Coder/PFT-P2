@@ -285,17 +285,17 @@ export const resetPassword = async (req, res) => {
 // =====================================================================================================================
 
 export const logoutUser = (req, res) => {
-  res.clearCookie("token", {
-    httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
-    sameSite: "lax",
-    path: "/"
-  })
+    res.clearCookie("token", {
+        httpOnly: true,
+        secure: true,
+        sameSite: "none",
+        path: "/"
+    });
 
-  return res.status(200).json({
-    success: true,
-    message: "Logged out successfully."
-  })
-}
+    return res.status(200).json({
+        success: true,
+        message: "Logged out successfully."
+    });
+};
 
 // =====================================================================================================================
