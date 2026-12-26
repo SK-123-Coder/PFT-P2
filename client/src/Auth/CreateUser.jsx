@@ -216,7 +216,12 @@ function CreateUser() {
           Already have an account?{" "}
           <Link
             to="/login"
-            className="font-medium text-sky-400 transition hover:text-sky-300"
+            onClick={(e) => loading && e.preventDefault()}
+            className={`font-medium text-sky-400 transition ${
+              loading
+                ? "pointer-events-none opacity-50"
+                : "hover:text-sky-300"
+            }`}
           >
             Login here
           </Link>

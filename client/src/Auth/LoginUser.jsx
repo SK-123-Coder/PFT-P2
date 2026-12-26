@@ -215,7 +215,12 @@ function LoginUser() {
         <div className="mb-7 text-right">
           <Link
             to="/forgetpassword"
-            className="text-sm text-sky-400 transition hover:text-sky-300"
+            onClick={(e) => loading && e.preventDefault()}
+            className={`text-sm text-sky-400 transition ${
+              loading
+                ? "pointer-events-none opacity-50"
+                : "hover:text-sky-300"
+            }`}
           >
             Forgot Password?
           </Link>
@@ -239,7 +244,12 @@ function LoginUser() {
           Don't have an account?{" "}
           <Link
             to="/createuser"
-            className="font-medium text-sky-400 hover:text-sky-300"
+            onClick={(e) => loading && e.preventDefault()}
+            className={`font-medium text-sky-400 ${
+              loading
+                ? "pointer-events-none opacity-50"
+                : "hover:text-sky-300"
+            }`}
           >
             Register here
           </Link>
